@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THAI STORY - มรดกวัฒนธรรมสยาม</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&family=Sarabun:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* --- การตั้งค่าพื้นฐาน (Reset & Global) --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            /* ใช้ฟอนต์ Kanit */
+            background-color: #1a1a1a;
+            /* สีพื้นหลังหลัก (ดำเทา) */
+            color: #ffffff;
+
+            /* สร้างลายจุดพื้นหลังด้วย CSS (ไม่ต้องใช้รูป) */
+            background-image: radial-gradient(#444 1px, transparent 1px);
+            background-size: 20px 20px;
+            /* ระยะห่างของจุด */
+        }
+
+        /* --- ส่วนแถบเมนูด้านบน (Navbar) --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            /* ให้โลโก้กับเมนูอยู่คนละฝั่ง */
+            align-items: center;
+            padding: 20px 50px;
+            background-color: transparent;
+            /* โปร่งใสตามรูป */
+        }
+
+        .logo {
+            font-family: 'Sarabun', sans-serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #e0aa6e;
+            /* สีส้มทอง */
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            /* ระยะห่างระหว่างเมนู */
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ccc;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        .btn-login {
+            background-color: #b30000;
+            /* สีแดงเข้ม */
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            /* ทำปุ่มมน */
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-login:hover {
+            background-color: #ff0000;
+        }
+
+        /* --- ส่วนเนื้อหาหลัก (Hero Section) --- */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .subtitle {
+            color: #e0aa6e;
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .main-title {
+            font-size: 4rem;
+            /* ขนาดตัวอักษรใหญ่ */
+            color: #e0aa6e;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .description {
+            color: #aaa;
+            max-width: 600px;
+            margin: 0 auto 50px auto;
+            /* จัดกึ่งกลาง */
+            line-height: 1.6;
+            font-weight: 300;
+        }
+
+        /* --- ส่วนรูปภาพ (Gallery) --- */
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 0 50px;
+            flex-wrap: wrap;
+            /* ให้ตกบรรทัดเมื่อหน้าจอเล็ก */
+        }
+
+        .card {
+            width: 1000px;
+            height: 600px;
+            border-radius: 20px;
+            /* มุมโค้ง */
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            /* ขยับขึ้นเล็กน้อยเมื่อเอาเมาส์ชี้ */
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            /* ให้รูปเต็มกรอบโดยไม่เสียสัดส่วน */
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Buffalo Racing</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">ประเพณีวิ่งควาย</a></li>
+                <li><a href="history.html">ประวัติและความเป็นมา</a></li>
+                <li><a href="howto.html">วิธีการเล่น</a></li>
+                <li><a href="login.html" class="btn-login">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="subtitle">"ยินดีต้อนรับสู่วัฒนธรรมไทย"</p>
+            <h1 class="main-title">ประเพณี</h1>
+            <p class="description">
+                สิ่งที่นิยมถือปฏิบัติสืบทอดกันมาเป็นแบบแผน ขนบธรรมเนียม หรือจารีตประเพณี สะท้อนถึงความเชื่อ วิถีชีวิต
+                และภูมิปัญญาของสังคม ซึ่งอาจเกี่ยวกับเรื่องส่วนบุคคล
+                เช่น การแต่งงาน การตาย หรือเป็นประเพณีส่วนรวม เช่น ประเพณีทางศาสนาและเทศกาลต่างๆ
+            </p>
+
+            <div class="gallery">
+                <div class="card">
+                    <img src="Gemini_Generated_Image_n8siubn8siubn8si.png" alt="">
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+
+</html>

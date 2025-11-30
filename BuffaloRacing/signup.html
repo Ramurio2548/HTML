@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก - Thai Culture</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- ใช้ CSS เดียวกันกับหน้า Login แต่เพิ่มส่วน Grid เข้ามา --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #1a1a1a;
+            background-image: radial-gradient(#444 1px, transparent 1px);
+            background-size: 20px 20px;
+            min-height: 100vh;
+            /* ใช้ min-height เผื่อฟอร์มยาวเกินหน้าจอ */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 20px;
+            /* เว้นขอบเผื่อจอมือถือ */
+        }
+
+        .form-container {
+            background: rgba(30, 30, 30, 0.95);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(224, 170, 110, 0.2);
+            width: 100%;
+            max-width: 500px;
+            /* กว้างกว่าหน้า Login นิดหน่อย */
+            border: 1px solid #333;
+        }
+
+        h2 {
+            color: #e0aa6e;
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+        }
+
+        /* จัด layout แบบ 2 คอลัมน์สำหรับ ชื่อ-นามสกุล */
+        .row-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        input,
+        select {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #444;
+            background-color: #2a2a2a;
+            color: white;
+            font-family: 'Kanit', sans-serif;
+            transition: 0.3s;
+        }
+
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: #e0aa6e;
+        }
+
+        /* ปรับแต่ง Dropdown */
+        select {
+            appearance: none;
+            /* ลบลูกศรเดิม */
+            cursor: pointer;
+            background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23e0aa6e%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            background-size: 12px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 30px;
+            background-color: #e0aa6e;
+            /* ปุ่มสมัครใช้สีทอง */
+            color: #1a1a1a;
+            /* ตัวหนังสือสีเข้ม */
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover {
+            background-color: #fff;
+        }
+
+        .link-text {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        .link-text a {
+            color: #e0aa6e;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-container">
+        <h2>สมัครสมาชิก</h2>
+        <form action="login.html">
+            <div class="row-grid">
+                <div class="input-group">
+                    <label for="firstname">ชื่อจริง</label>
+                    <input type="text" id="firstname" required>
+                </div>
+                <div class="input-group">
+                    <label for="lastname">นามสกุล</label>
+                    <input type="text" id="lastname" required>
+                </div>
+            </div>
+
+            <div class="row-grid">
+                <div class="input-group">
+                    <label for="province">จังหวัดที่อาศัยอยู่</label>
+                    <select id="province">
+                        <option value="" disabled selected>เลือกจังหวัด...</option>
+                        <option value="Bangkok">กรุงเทพมหานคร</option>
+                        <option value="Chonburi">ชลบุรี</option>
+                        <option value="Chiang Mai">เชียงใหม่</option>
+                        <option value="Phuket">ภูเก็ต</option>
+                        <option value="Khon Kaen">ขอนแก่น</option>
+                        <option value="Other">อื่นๆ</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="nationality">สัญชาติ</label>
+                    <input type="text" id="nationality" placeholder="เช่น ไทย" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label for="email">อีเมล</label>
+                <input type="email" id="email" placeholder="name@example.com" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">รหัสผ่าน</label>
+                <input type="password" id="password" required>
+            </div>
+
+            <div class="input-group">
+                <label for="confirm-password">ยืนยันรหัสผ่าน</label>
+                <input type="password" id="confirm-password" required>
+            </div>
+
+            <button type="submit" class="btn-submit">ลงทะเบียน</button>
+
+            <div class="link-text">
+                มีบัญชีอยู่แล้ว? <a href="login.html">กลับไปเข้าสู่ระบบ</a>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+</html>

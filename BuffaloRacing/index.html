@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ประเพณีวิ่งควาย - Chonburi Buffalo Racing</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&family=Sarabun:wght@700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* --- 1. ตั้งค่าพื้นหลังและฟอนต์ --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #1a1a1a;
+            /* สีพื้นดำเทา */
+            color: #ffffff;
+            /* ลายจุดพื้นหลัง */
+            background-image: radial-gradient(#444 1px, transparent 1px);
+            background-size: 20px 20px;
+            min-height: 100vh;
+        }
+
+        /* --- 2. แถบเมนูด้านบน --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            position: sticky;
+            /* ให้เมนูติดด้านบนเวลาเลื่อนลง */
+            top: 0;
+            background: rgba(26, 26, 26, 0.95);
+            /* พื้นหลังโปร่งแสงนิดๆ */
+            z-index: 100;
+            border-bottom: 1px solid #333;
+        }
+
+        .logo {
+            font-family: 'Sarabun', sans-serif;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #e0aa6e;
+            /* สีทอง */
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #bbb;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #e0aa6e;
+        }
+
+        .btn-login {
+            background-color: #b30000;
+            /* ปุ่มสีแดง */
+            color: white !important;
+            padding: 8px 20px;
+            border-radius: 20px;
+        }
+
+        /* --- 3. ส่วนหัวข้อใหญ่ --- */
+        .page-header {
+            text-align: center;
+            padding-top: 60px;
+            padding-bottom: 40px;
+        }
+
+        .subtitle {
+            color: #e0aa6e;
+            font-size: 1rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .main-title {
+            font-size: 4rem;
+            font-weight: 600;
+            color: #e0aa6e;
+            text-shadow: 0 0 15px rgba(224, 170, 110, 0.4);
+        }
+
+        /* --- 4. จัดหน้า ซ้ายรูป-ขวาข้อความ --- */
+        .content-container {
+            display: flex;
+            /* ใช้ Flexbox จัดเรียงแนวนอน */
+            align-items: flex-start;
+            /* ให้เริ่มจัดจากด้านบน */
+            justify-content: center;
+            max-width: 1200px;
+            margin: 0 auto 80px auto;
+            padding: 0 40px;
+            gap: 60px;
+            /* ระยะห่างระหว่างรูปกับข้อความ */
+        }
+
+        /* ฝั่งซ้าย: รูปภาพ */
+        .image-box {
+            flex: 1;
+            /* กินพื้นที่ 1 ส่วน */
+        }
+
+        .image-box img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+            /* มุมโค้ง */
+            box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5);
+            /* เงาสวยๆ */
+            object-fit: cover;
+        }
+
+        /* ฝั่งขวา: ข้อความ */
+        .text-box {
+            flex: 1;
+            /* กินพื้นที่ 1 ส่วนเท่ากัน */
+            padding-top: 10px;
+            /* ขยับลงนิดหน่อยให้สวย */
+        }
+
+        .text-box h2 {
+            font-size: 2rem;
+            color: #fff;
+            margin-bottom: 20px;
+            border-left: 4px solid #b30000;
+            /* ขีดแดงหน้าหัวข้อ */
+            padding-left: 15px;
+        }
+
+        .text-box p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            /* ระยะห่างบรรทัดทำให้อ่านง่าย */
+            color: #ccc;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+
+        /* Responsive: ถ้าจอเล็กกว่า 768px (มือถือ/แท็บเล็ต) ให้เรียงแนวตั้ง */
+        @media (max-width: 768px) {
+            .content-container {
+                flex-direction: column;
+                /* เปลี่ยนเป็นแนวตั้ง */
+                gap: 30px;
+            }
+
+            .main-title {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Buffalo Racing</div>
+        <nav>
+            <ul>
+                <li><a href="RunBuffalo.html">หน้าแรก</a></li>
+                <li><a href="index.html">ประเพณีวิ่งควาย</a></li>
+                <li><a href="history.html" style="color:#fff;">ประวัติและความเป็นมา</a></li>
+                <li><a href="howto.html">กติกาการเล่น</a></li>
+                <li><a href="login.html" class="btn-login">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <p class="subtitle">"Unseen Thailand"</p>
+        <h1 class="main-title">ประเพณีวิ่งควาย</h1>
+    </section>
+
+    <section class="content-container">
+
+        <div class="image-box">
+            <img src="Gemini_Generated_Image_kqbgxukqbgxukqbg.png" alt="งานประเพณีวิ่งควาย ชลบุรี">
+        </div>
+
+        <div class="text-box">
+            <h2>ตำนานแห่งเมืองชลบุรี</h2>
+            <p>
+                ประเพณีวิ่งควาย เป็นประเพณีเก่าแก่และเป็นเอกลักษณ์หนึ่งเดียวในโลกของจังหวัดชลบุรี
+                ที่จัดสืบทอดกันมายาวนานกว่า 100 ปี โดยจะจัดขึ้นในวันขึ้น 14 ค่ำ เดือน 11 ของทุกปี
+                (ก่อนวันออกพรรษา 1 วัน) ณ บริเวณหน้าศาลากลางจังหวัดชลบุรี
+            </p>
+            <p>
+                วัตถุประสงค์หลักของงานนี้ คือการทำขวัญควายและเปิดโอกาสให้ควายได้พักผ่อน
+                หลังจากที่ต้องตรากตรำช่วยชาวนาไถนามาตลอดฤดูกาลเพาะปลูก
+                นอกจากนี้ยังเป็นโอกาสให้ชาวนาได้มาพบปะสังสรรค์ นำผลผลิตทางการเกษตรมาค้าขายแลกเปลี่ยนกัน
+            </p>
+            <p>
+                ไฮไลท์สำคัญคือกิจกรรม "วิ่งควาย" ซึ่งแบ่งเป็นรุ่นต่างๆ เช่น รุ่นจิ๋ว รุ่นเล็ก รุ่นใหญ่
+                ที่สร้างความตื่นเต้นเร้าใจและเสียงหัวเราะให้กับนักท่องเที่ยวทั้งชาวไทยและชาวต่างชาติ
+            </p>
+        </div>
+
+    </section>
+
+</body>
+
+</html>
